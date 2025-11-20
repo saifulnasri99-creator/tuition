@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Online Tuition — [Your Name]</title>
+  <meta name="description" content="Online tuition and home tutoring for primary and secondary students. Subject-focused lessons, trial class, and flexible scheduling.">
+  <!-- Simple, modern styles (no frameworks) -->
+  <style>
+    :root{
+      --accent:#0ea5a4;
+      --accent-2:#0369a1;
+      --muted:#6b7280;
+      --card:#ffffff;
+      --bg:#f8fafc;
+      --radius:12px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;background:var(--bg);color:#0f172a;line-height:1.5}
+
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+
+    header{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+    nav a{margin-left:18px;color:var(--muted);text-decoration:none}
+    nav a.cta{background:var(--accent);color:#fff;padding:8px 12px;border-radius:8px}
+
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:28px 0}
+    .hero h1{font-size:32px;margin:0 0 12px}
+    .hero p{color:var(--muted);margin:0 0 18px}
+    .features{display:flex;gap:10px;flex-wrap:wrap}
+    .feature{background:linear-gradient(180deg,#fff,#fbfdff);border-radius:10px;padding:12px;border:1px solid #e6eef6;box-shadow:0 6px 18px rgba(2,6,23,0.04);flex:1;min-width:160px}
+
+    .card{background:var(--card);border-radius:var(--radius);padding:18px;border:1px solid #e6eef6;box-shadow:0 8px 30px rgba(2,6,23,0.04)}
+
+    form label{display:block;font-size:13px;margin-bottom:6px;color:var(--muted)}
+    input,select,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #dbeafe;background:#fff}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--accent);color:#fff;border:none;cursor:pointer}
+
+    .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+    .service{padding:14px;border-radius:10px;background:linear-gradient(180deg,#fff,#f8ffff);border:1px solid #e6eef6}
+
+    .testimonials{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+    .testi{padding:12px;border-radius:10px;background:#fff;border:1px solid #eef2ff}
+
+    footer{margin-top:30px;padding:20px 0;color:var(--muted);font-size:14px}
+
+    /* WhatsApp floating */
+    .whatsapp{position:fixed;right:18px;bottom:18px;background:#25D366;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(2,6,23,0.16);z-index:60}
+    .whatsapp a{color:white;text-decoration:none;font-size:22px}
+
+    /* Responsive */
+    @media (max-width:980px){.hero{grid-template-columns:1fr;}.services{grid-template-columns:repeat(2,1fr)}.testimonials{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:560px){.services,.testimonials{grid-template-columns:1fr}.grid-2{grid-template-columns:1fr}.nav{display:none}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">OT</div>
+        <div>
+          <div style="font-weight:700">Online Tuition</div>
+          <div style="font-size:13px;color:var(--muted)">Home & Online Tutoring</div>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact" class="cta">Book Trial</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <h1>Effective, friendly tuition — online & home</h1>
+          <p>Personalised lessons for Primary, Secondary and SPM. Flexible schedule, topic-focused lessons and progress tracking to help students improve fast.</p>
+
+          <div class="features">
+            <div class="feature">
+              <strong>Experienced Tutor</strong>
+              <div style="font-size:13px;color:var(--muted)">5+ years teaching Maths & Science</div>
+            </div>
+            <div class="feature">
+              <strong>Trial Class</strong>
+              <div style="font-size:13px;color:var(--muted)">1-hour trial at low cost</div>
+            </div>
+            <div class="feature">
+              <strong>Flexible Timing</strong>
+              <div style="font-size:13px;color:var(--muted)">Weekdays & weekends</div>
+            </div>
+          </div>
+
+          <div style="margin-top:18px">
+            <a class="btn" href="#contact">Book a Trial</a>
+            <a style="margin-left:10px;color:var(--muted);text-decoration:none" href="#pricing">See pricing →</a>
+          </div>
+
+          <div class="card" style="margin-top:18px">
+            <div style="display:flex;align-items:center;gap:12px">
+              <div style="background:#eef2ff;padding:10px;border-radius:10px">🎓</div>
+              <div>
+                <div style="font-weight:700">Subjects</div>
+                <div style="font-size:13px;color:var(--muted)">Math, Science, English, Add Maths (KSSM/SPM/IGCSE)</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Booking card -->
+        <aside class="card">
+          <h3 style="margin-top:0">Book a trial class</h3>
+          <!-- NOTE: Replace form action with your Formspree/Backend endpoint -->
+          <form id="booking-form" action="https://formspree.io/f/your-form-id" method="POST">
+            <label for="name">Parent / Student name</label>
+            <input id="name" name="name" required>
+
+            <label for="email">Email</label>
+            <input id="email" type="email" name="email" required>
+
+            <label for="phone">Phone / WhatsApp</label>
+            <input id="phone" name="phone" placeholder="e.g. +6012xxxxxxx" required>
+
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject">
+              <option>Math</option>
+              <option>Science</option>
+              <option>English</option>
+              <option>Additional Math</option>
+            </select>
+
+            <label for="level">Level</label>
+            <select id="level" name="level">
+              <option>Primary</option>
+              <option>Lower Secondary</option>
+              <option>Upper Secondary / SPM</option>
+              <option>IGCSE / International</option>
+            </select>
+
+            <label for="message">Preferred time / message</label>
+            <textarea id="message" name="message" rows="3"></textarea>
+
+            <input type="hidden" name="_subject" value="New trial booking">
+            <button class="btn" type="submit" style="width:100%;margin-top:10px">Request Trial</button>
+          </form>
+
+          <div style="font-size:13px;color:var(--muted);margin-top:10px">Or contact via WhatsApp</div>
+          <a href="https://wa.me/6012YOURNUMBER" target="_blank" style="display:inline-block;margin-top:8px;text-decoration:none" class="btn">WhatsApp</a>
+        </aside>
+      </section>
+
+      <section id="about" style="margin-top:18px">
+        <div class="card">
+          <h2>About me</h2>
+          <p style="color:var(--muted)">Hi — I'm <strong>[Your Name]</strong>, a committed tutor with X years of experience helping students reach their academic goals. I focus on building strong fundamentals, exam techniques and confidence.</p>
+
+          <div class="grid-2" style="margin-top:12px">
+            <div>
+              <h4>Teaching approach</h4>
+              <ul>
+                <li>Structured lesson plans</li>
+                <li>Homework & progress tracking</li>
+                <li>Custom worksheets</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Credentials</h4>
+              <ul>
+                <li>Bachelor in Science / Education</li>
+                <li>SPM / IGCSE exam prep experience</li>
+                <li>Police/background check (if applicable)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" style="margin-top:18px">
+        <h2>Services</h2>
+        <div class="services">
+          <div class="service">
+            <strong>1-to-1 Online Class</strong>
+            <div style="font-size:13px;color:var(--muted)">Zoom/Google Meet, personalised plan</div>
+          </div>
+          <div class="service">
+            <strong>Home Tuition</strong>
+            <div style="font-size:13px;color:var(--muted)">Tuition at student's home (area-based)</div>
+          </div>
+          <div class="service">
+            <strong>Group Classes</strong>
+            <div style="font-size:13px;color:var(--muted)">Small groups for revision sessions</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing" style="margin-top:18px">
+        <h2>Pricing</h2>
+        <div class="card grid-2">
+          <div>
+            <h3>Trial Class</h3>
+            <p style="color:var(--muted)">45–60 minutes — RM 30</p>
+            <h3 style="margin-top:12px">1-to-1 Online</h3>
+            <p style="color:var(--muted)">RM 60 / hour (package discounts available)</p>
+          </div>
+          <div>
+            <h3>Home Tuition</h3>
+            <p style="color:var(--muted)">RM 70 / hour (travel allowed within Klang Valley)</p>
+            <h3 style="margin-top:12px">Group (2–4 students)</h3>
+            <p style="color:var(--muted)">RM 40 / hour per student</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="testimonials" style="margin-top:18px">
+        <h2>Testimonials</h2>
+        <div class="testimonials">
+          <div class="testi">"My son's grades improved from C to A- in 3 months." — Parent, Shah Alam</div>
+          <div class="testi">"Clear explanations and useful notes." — Student</div>
+          <div class="testi">"Punctual and patient tutor." — Parent, Klang</div>
+        </div>
+      </section>
+
+      <section id="contact" style="margin-top:18px">
+        <h2>Contact</h2>
+        <div class="card">
+          <div style="display:flex;gap:18px;flex-wrap:wrap">
+            <div style="flex:1;min-width:260px">
+              <h3>Get in touch</h3>
+              <p style="color:var(--muted)">Phone / WhatsApp: <strong>+60 12-XXXXXXX</strong><br>Email: <strong>youremail@example.com</strong></p>
+              <p style="color:var(--muted)">Service Area: Klang Valley & Online</p>
+            </div>
+            <div style="flex:1;min-width:260px">
+              <!-- Small contact form that uses the same endpoint as booking. You can change the backend. -->
+              <form action="https://formspree.io/f/your-form-id" method="POST">
+                <label for="cname">Name</label>
+                <input id="cname" name="name" required>
+                <label for="cphone">Phone / WhatsApp</label>
+                <input id="cphone" name="phone">
+                <label for="cmsg">Message</label>
+                <textarea id="cmsg" name="message" rows="3"></textarea>
+                <button class="btn" type="submit" style="margin-top:8px">Send message</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>© <strong>[Your Name]</strong> — Online Tuition</div>
+        <div style="color:var(--muted)">Built with ❤️ • Simple web page template</div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- WhatsApp floating button -->
+  <div class="whatsapp">
+    <a href="https://wa.me/6012YOURNUMBER" target="_blank" aria-label="Chat on WhatsApp">💬</a>
+  </div>
+
+  <!-- Minimal JS: validate form and show success message -->
+  <script>
+    document.getElementById('booking-form')?.addEventListener('submit', function(e){
+      // Basic client-side UX: show a quick success message and allow form to submit.
+      alert('Thanks — your trial request will be sent. Please check your email for confirmation.');
+      // Note: if you're using Formspree replace the action in the form tag with your form endpoint.
+    });
+  </script>
+</body>
+</html>
